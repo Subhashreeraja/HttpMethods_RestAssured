@@ -19,8 +19,12 @@ public class CreateUserTest {
 	  payload.put("body", "Learning Rest Assured");
 	  payload.put("userId", 1);
 	  
-	  Response response = RestAssured.given().contentType(ContentType.JSON).body(payload).
-			  when().post("https://jsonplaceholder.typicode.com/posts");
+	  Response response = RestAssured
+			  .given()
+			  .contentType(ContentType.JSON)
+			  .body(payload)
+			  .when()
+			  .post("https://jsonplaceholder.typicode.com/posts");
 	  
 	  System.out.println("Status Code:"+response.getStatusCode());
 	  

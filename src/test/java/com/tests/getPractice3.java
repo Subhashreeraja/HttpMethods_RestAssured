@@ -10,7 +10,10 @@ public class getPractice3 {
   @Test
   public void f() {
 
-	  Response response = RestAssured.given().when().get("https://jsonplaceholder.typicode.com/posts/1/comments");
+	  Response response = RestAssured
+			              .given()
+			              .when()
+			              .get("https://jsonplaceholder.typicode.com/posts/1/comments");
 	  
 	  System.out.println("Status Code:"+response.getStatusCode());
 	  

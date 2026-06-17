@@ -11,7 +11,10 @@ public class getPractice4 {
   public void getpractice4() {
 	  
 
-	  Response response = RestAssured.given().when().get("https://jsonplaceholder.typicode.com/comments?postId=1");
+	  Response response = RestAssured
+			              .given()
+			              .when()
+			              .get("https://jsonplaceholder.typicode.com/comments?id=3");
 	  
 	  System.out.println("Status Code:"+response.getStatusCode());
 	  
